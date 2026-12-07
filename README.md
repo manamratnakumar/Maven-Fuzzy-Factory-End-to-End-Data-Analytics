@@ -1,142 +1,289 @@
-# Maven-Fuzzy-Factory-End-to-End-Data-Analytics
-End-to-end e-commerce data analytics project using SQL Server, Python, and Power BI to analyze sales performance, customer behavior, marketing effectiveness, and business growth. 
+Maven Fuzzy Factory – End-to-End E-Commerce Data Analytics
 
-📌 Project Overview
+SQL • Python • Power BI | Business Intelligence & Performance Analytics
 
-Maven Fuzzy Factory is an e-commerce data analytics project focused on analyzing sales performance, customer behavior, website conversion, product performance, and marketing effectiveness.
+An end-to-end e-commerce analytics project designed to evaluate revenue performance, marketing effectiveness, product profitability, customer purchasing behaviour, and website conversion.
 
-This project follows a real-world end-to-end data analytics workflow, transforming raw data into actionable insights using SQL Server, Python, and Power BI.
+This project demonstrates a complete data analytics workflow, transforming raw e-commerce data into actionable business insights using SQL, Python, and Power BI.
 
- 🎯 Business Problem
+Project Overview:
 
-The business needs to understand how website traffic converts into revenue, which marketing channels generate the best performance, how customers purchase products, and where opportunities exist to improve profitability, customer retention, and overall business growth.
+The objective is to develop a business intelligence solution that enables stakeholders to monitor e-commerce performance, understand customer behaviour, evaluate marketing channels, identify product profitability patterns, and make data-driven decisions.
 
-The objective is to identify performance gaps, uncover growth opportunities, and support data-driven business decisions through analytics.
+Problem Statement → Data Collection → Data Cleaning → SQL Analysis → Python Analysis → Power BI Dashboard → Business Insights → Recommendations & Actions
 
-## 🛠️ Tools & Technologies
+Executive Business Performance
 
-- **SQL Server** – Data extraction, querying, KPI calculations, business analysis, and advanced SQL techniques.
-- **Python** – Data analysis, exploratory data analysis (EDA), data manipulation, and visualization.
-- **Power BI** – Interactive dashboards, data modeling, DAX measures, KPI tracking, and business reporting.
-- **Excel** – Data inspection, validation, and preliminary analysis.
-- **GitHub** – Version control, project documentation, and portfolio presentation.
+The analysis covers the reporting period represented in the Power BI dashboards (March 2012 – March 2015).
 
-  🔄 Project Workflow
+Business KPI                       Project Result
 
-1. **Problem Statement** – Define business objectives and analytical questions.
-2. **Data Collection** – Collect and understand the raw datasets.
-3. **Data Cleaning** – Handle missing values, duplicates, data inconsistencies, and validate data.
-4. **SQL Analysis** – Perform business analysis using joins, CTEs, window functions, aggregations, and KPI calculations.
-5. **Python Analysis** – Conduct exploratory data analysis, trend analysis, and data visualization.
-6. **Power BI Dashboard** – Develop interactive dashboards with KPI cards, DAX measures, slicers, drill-through, bookmarks, and time intelligence.
-7. **Business Insights** – Identify patterns, trends, performance gaps, and growth opportunities.
-8. **Recommendations** – Translate findings into actionable business strategies.
+Total Revenue                      $1,938,509.75
 
-## 📊 Power BI Dashboards
+Gross Profit                       $1,216,139.50
 
-### 1. Executive Overview
-Provides a high-level overview of business performance through revenue, orders, customers, and key performance indicators.
+Cost of Goods Sold                 $722,370.25
 
-### 2. Revenue & Profitability Analysis
-Analyzes revenue, costs, gross profit, gross margin, and profitability trends.
+Gross Profit Margin                62.74%
 
-### 3. Marketing Performance
-Evaluates marketing channels, campaign performance, traffic, conversion rates, and revenue contribution.
+Total Orders                       32,313
 
-### 4. Product Performance
-Analyzes product sales, revenue contribution, product trends, and purchasing behavior.
+Total Customers                    31,696
 
-### 5. Customer & Website Analytics
-Evaluates customer behavior, website sessions, conversion performance, and repeat purchasing patterns.
+Website Sessions                   472,871
 
-## 📈 Key Business KPIs
+Conversion Rate                    6.83%
 
-| KPI | Value |
-|---|---:|
-| Total Revenue | $1,938,509.75 |
-| Gross Profit | $1,216,139.50 |
-| Gross Margin | 62.74% |
-| Total Orders | 32,313 |
-| Total Customers | 31,696 |
-| Website Sessions | 472,871 |
-| Conversion Rate | 6.83% |
-| Average Order Value (AOV) | $59.99 |
-| Refund Amount | $85,338.69 |
-| Refund Rate | 4.32% |
-| Repeat Purchase Rate | 1.86% |
+Average Order Value                $59.99
 
-## 💡 Key Business Insights
+Revenue per Session                $4.10
 
-- Generated approximately **$1.94M in revenue** from **32,313 orders**.
-- Achieved a **62.74% gross margin**, generating approximately **$1.22M in gross profit**.
-- Acquired **31,696 customers**, of whom **31,105 were one-time customers**.
-- Identified a **1.86% repeat purchase rate**, highlighting an opportunity to improve customer retention.
-- Generated **472,871 website sessions** with a **6.83% conversion rate**.
-- Recorded **$85,338.69 in refunds**, with a **4.32% refund rate**.
-- Identified opportunities to improve repeat purchases, marketing efficiency, website conversion, and product profitability.
+Refund Amount                      $85,338.69
 
-## 🚀 Business Recommendations
+Refunded Items                     1,731
 
-- Implement targeted email marketing and remarketing campaigns to increase repeat purchases.
-- Develop cross-selling, upselling, and product bundling strategies to improve Average Order Value.
-- Optimize marketing campaigns based on conversion rate, revenue contribution, and traffic quality.
-- Improve website user experience and checkout flow to increase conversion.
-- Investigate products with high refund rates and address product quality or customer expectation issues.
-- Monitor customer retention, revenue, profitability, and marketing KPIs through Power BI dashboards.
+Refund Rate                        4.32%
 
-## 📁 Repository Structure
+Repeat Customers                   591
 
-``text
+Repeat Purchase Rate               1.86%
 
-Maven-Fuzzy-Factory-End-to-End-Data-Analytics/
-│
+Average Days to Second Purchase    35.16
 
-├── 01_Problem_Statement/
+Business KPI
 
-├── 02_Data_Collection/
+Project Result
 
-├── 03_Data_Cleaning/
+Total Revenue
 
-├── 04_SQL_Analysis/
+$1,938,509.75
 
-├── 05_Python_Analysis/
+Gross Profit
 
-├── 06_PowerBI_Dashboard/
+$1,216,139.50
 
-├── 07_Business_Insights/
+Cost of Goods Sold
 
-├── 08_Recommendations/
+$722,370.25
 
-└── README.md
+Gross Profit Margin
 
-## 🧠 Skills Demonstrated
+62.74%
 
-- SQL Querying & Advanced SQL Analytics
-- Data Cleaning & Data Validation
-- Exploratory Data Analysis (EDA)
-- Python Data Analysis
-- KPI Development & Business Metrics
-- Data Modeling & Relationships
-- DAX & Time Intelligence
-- Interactive Dashboard Development
-- Data Visualization & Storytelling
-- Business Insights & Strategic Recommendations
+Total Orders
 
-## 🎯 Project Objective
+32,313
 
-The objective of this project is to simulate a real-world data analyst workflow by extracting, cleaning, analyzing, and visualizing e-commerce data to uncover business insights, identify performance gaps, and provide data-driven recommendations that support business growth, profitability, marketing optimization, and customer retention.
+Total Customers
 
-## 📸 Dashboard Previews
-![Executive Overview Dashboard](https://raw.githubusercontent.com/manamratnakumar/Maven-Fuzzy-Factory-End-to-End-Data-Analytics/main/06_PowerBI_Dashboard/Excutive%20Overview.png)
+31,696
 
-![Revenue and Profitability Analysis](https://raw.githubusercontent.com/manamratnakumar/Maven-Fuzzy-Factory-End-to-End-Data-Analytics/main/06_PowerBI_Dashboard/Revenue%20and%20Profitability%20analysis.png)
+Website Sessions
 
-![Marketing Performance](https://raw.githubusercontent.com/manamratnakumar/Maven-Fuzzy-Factory-End-to-End-Data-Analytics/main/06_PowerBI_Dashboard/Marketing%20Perfomance.png)
+472,871
 
-![Product Performance](https://raw.githubusercontent.com/manamratnakumar/Maven-Fuzzy-Factory-End-to-End-Data-Analytics/main/06_PowerBI_Dashboard/Product%20Perfomance.png)
+Conversion Rate
 
-![Customer & Website Analytics](https://raw.githubusercontent.com/manamratnakumar/Maven-Fuzzy-Factory-End-to-End-Data-Analytics/main/06_PowerBI_Dashboard/Customer%20%26%20Website%20Analytics.png)
+6.83%
 
-### 📥 Download Interactive Power BI Report
+Average Order Value
 
-[Download the Maven Fuzzy Factory Power BI Dashboard (.pbix)](https://drive.google.com/file/d/1Na0stM7bgaWJr9ZsfepF6RcXPMXmrZif/view?usp=drive_link)
+$59.99
+
+Revenue per Session
+
+$4.10
+
+Refund Amount
+
+$85,338.69
+
+Refunded Items
+
+1,731
+
+Refund Rate
+
+4.32%
+
+Repeat Customers
+
+591
+
+Repeat Purchase Rate
+
+1.86%
+
+Average Days to Second Purchase
+
+35.16
+
+Business Problem
+
+E-commerce businesses generate large volumes of website, order, customer, product, and marketing data. Without structured analysis, it can be difficult to understand which channels drive revenue, where customers drop out of the purchase funnel, which products contribute to profitability, and how effectively the business retains customers.
+
+This project addresses the following business questions:
+
+1. How are revenue, orders, and gross profit performing over time?
+
+2. Which marketing channels and campaigns generate the strongest revenue and conversion performance?
+
+3. Where do users drop out of the website conversion funnel?
+
+4. Which products contribute most to revenue and gross profit?
+
+5. How do product revenue, cost of goods sold, and refund rates compare?
+
+6. What does customer purchasing behaviour reveal about repeat purchases?
+
+7. How do customer acquisition and website sessions change over time?
+
+8. What opportunities can improve marketing efficiency, profitability, and customer retention?
+
+Technology Stack
+
+Technology                                           Purpose
+
+SQL                                                  Data extraction, transformation, and business analysis
+
+Python                                               Data analysis and exploratory data analysis
+
+Pandas                                               Data manipulation and transformation
+
+NumPy                                                Numerical analysis
+
+Matplotlib                                           Data visualization
+
+Power BI Desktop                                     Interactive dashboard development
+
+Power Query                                          Data transformation and preparation
+
+DAX                                                  KPI calculations and analytical measures
+
+GitHub                                               Project documentation and version control
+
+Google Drive                                         Hosting the interactive Power BI report
+
+End-to-End Project Workflow
+
+01. Problem Statement
+
+Defined the business problem, analytical objectives, key performance indicators, and business questions across revenue, marketing, products, customers, and website performance.
+
+02. Data Collection
+
+Collected and organized the Maven Fuzzy Factory e-commerce datasets required for website activity, orders, customers, products, and marketing performance analysis.
+
+03. Data Cleaning
+
+Prepared the data for reliable analysis through data validation and transformation activities.
+
+Data quality assessment
+
+Missing value checks
+
+Duplicate record validation
+
+Data type validation
+
+Date and time validation
+
+Key and relationship validation
+
+Data consistency checks
+
+Preparation of analysis-ready tables
+
+04. SQL Analysis
+
+Used SQL to answer business questions and calculate performance metrics across sales, customers, products, marketing, and website activity.
+
+SQL techniques:
+
+Joins and aggregations
+
+Common Table Expressions (CTEs)
+
+Subqueries
+
+Window Functions
+
+Ranking Functions
+
+Date-based analysis
+
+Trend analysis
+
+Conversion funnel analysis
+
+Customer purchasing analysis
+
+Product and marketing performance analysis
+
+05. Python Analysis
+
+Used Python for data exploration, analysis, and visualization to complement the SQL findings.
+
+Data loading and inspection
+
+Data cleaning and preparation
+
+Exploratory Data Analysis (EDA)
+
+Descriptive analysis
+
+Revenue and order trends
+
+Customer purchasing behaviour
+
+Marketing and website performance analysis
+
+Product performance analysis
+
+Data visualization
+
+Developed an interactive, multi-page Power BI report to monitor business performance and explore key analytical areas.
+
+Dashboard Pages:
+
+Executive Business Performance Overview
+
+Revenue & Profitability Analysis
+
+Marketing Performance Analytics
+
+Product Performance Analytics
+
+Customer & Website Analytics
+
+Marketing Campaign Drill-through
+
+Product Drill-through
+
+Advanced Power BI Features:
+
+Data modelling and table relationships
+
+Power Query transformations
+
+DAX measures and calculated KPIs
+
+Interactive slicers and filters
+
+Drill-through navigation
+
+Dynamic KPI reporting
+
+Time-based trend analysis
+
+Cross-filtering and interactive visuals
+
+Reset report navigation
+
+
+
+
+
+
+
+
