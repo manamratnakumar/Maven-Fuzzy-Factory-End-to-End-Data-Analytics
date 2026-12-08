@@ -189,8 +189,9 @@ Developed an interactive, multi-page Power BI report to monitor business perform
 
 [Explore Power BI Dashboard](06_PowerBI_Dashboard/)
 
-[Download the Maven Fuzzy Factory Power BI Dashboard (.pbix)](https://drive.google.com/file/d/1Na0stM7bgaWJr9ZsfepF6RcXPMXmrZif/view?usp=drive_link)
+## 📥 Download Interactive Power BI Report
 
+[Download Maven Fuzzy Factory Power BI Dashboard (.pbix)](https://drive.google.com/uc?export=download&id=1Na0stM7bgaWJr9ZsfepF6RcXPMXmrZif)
 ### 07. Business Insights
 
 Translated SQL, Python, and Power BI analysis into business findings.
